@@ -1,0 +1,139 @@
+.controls-container {
+  position: absolute;
+  bottom: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  z-index: 10;
+}
+
+.record-button,
+.stop-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 24px 48px;
+  border: none;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.record-button {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.record-button:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+.record-button:active {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(0.95);
+}
+
+.stop-button {
+  background: rgba(239, 68, 68, 0.8);
+  color: #fff;
+}
+
+.stop-button:hover {
+  background: rgba(239, 68, 68, 1);
+  transform: scale(1.05);
+}
+
+.mic-icon,
+.stop-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.record-button span,
+.stop-button span {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.export-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 32px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+}
+
+.export-section h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.download-button,
+.new-recording-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 32px;
+  border: none;
+  border-radius: 100px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.download-button {
+  background: linear-gradient(135deg, #A855F7, #F97316);
+  color: #fff;
+}
+
+.download-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 24px rgba(168, 85, 247, 0.4);
+}
+
+.new-recording-button {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.new-recording-button:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.error-message {
+  padding: 20px 32px;
+  background: rgba(239, 68, 68, 0.2);
+  border: 1px solid rgba(239, 68, 68, 0.5);
+  border-radius: 16px;
+  color: #fff;
+}
+
+.error-message p {
+  margin: 0;
+  font-size: 16px;
+}
+
+.instructions {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.instructions p {
+  margin: 8px 0;
+}
